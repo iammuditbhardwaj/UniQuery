@@ -1,0 +1,28 @@
+﻿DevOps Engineer Course
+Course Name: DevOps / DevOps & CI/CD Training
+Duration:
+• 2–6 months typical 
+Eligibility:
+• No strict prerequisites (IT background helpful) 
+Fees:
+• ₹20,000 – ₹1,00,000 (varies by institute & depth) 
+Curriculum / Syllabus (Typical):
+• DevOps fundamentals
+• Version control (Git)
+• Linux basics
+• CI/CD with Jenkins
+• Containerization: Docker & Kubernetes
+• Monitoring & logging
+• Infrastructure automation 
+Tools Taught:
+Git, Docker, Kubernetes, Jenkins, Terraform/Ansible (depending on course) 
+Projects Included:
+• CI/CD pipeline design
+• Deployment automation
+• Containerized app deployment 
+Certification Info:
+Certificate of completion (many offer vendor certificates) 
+Placement Support Detail:
+• Resume and interview preparation
+• Practical assessment reviews
+• Placement assistance in some programs

@@ -1,0 +1,27 @@
+﻿MERN Stack Development Course
+Course Name: MERN Stack / Full Stack Web Development
+Duration:
+• 3–6 months typical 
+Eligibility:
+• Anyone with interest in web dev (beginner to advanced) 
+Fees:
+• ₹20,000 – ₹70,000+ depending on provider 
+Curriculum / Syllabus (Typical):
+• HTML, CSS, JavaScript
+• React (Frontend)
+• Node.js & Express (Backend)
+• MongoDB & NoSQL
+• REST API development
+• Authentication, deployment basics 
+Tools Taught:
+MongoDB, Express.js, React.js, Node.js, Git/GitHub, VS Code 
+Projects Included:
+• E-commerce app
+• CRUD app with authentication
+• Dashboard & portfolio projects 
+Certification Info:
+Completion certificates (varies by institute) 
+Placement Support Detail:
+• Interview preparation
+• Mock interviews
+• Job referrals / job boards

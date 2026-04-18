@@ -1,0 +1,28 @@
+﻿Machine Learning Course
+Course Name: Machine Learning / ML Engineering Certification
+Duration:
+• 8 Weeks – 6 Months (depending on depth) 
+Eligibility:
+• Basic Python knowledge recommended
+• Any graduate can join 
+Fees:
+• Varies widely (₹15,000 – ₹1,50,000+) depending on mode & depth 
+Curriculum / Syllabus (Typical):
+• Python for ML
+• Supervised & Unsupervised Learning
+• Regression & Classification
+• Neural Networks basics
+• Model evaluation & tuning
+• Practical ML use cases 
+Tools Taught:
+Python, Numpy, Pandas, Scikit-Learn, TensorFlow/Keras (sometimes) 
+Projects Included:
+• Real-world classification/regression projects
+• Analytics models (e.g., customer churn, fraud detection) 
+Certification Info:
+Course completion certificate (often industry recognised) 
+Placement Support Detail:
+• Resume support
+• Mock interview prep
+• Job/internship listings
+• Sometimes 100% placement support in paid programs

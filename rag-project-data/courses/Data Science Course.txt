@@ -1,0 +1,33 @@
+﻿Data Science Course
+Course Name: Data Science / Data Science & Analytics Program
+Duration:
+• Typically 3–6 months for certification programs
+• 6–12 months for advanced job-oriented courses 
+Eligibility:
+• 12th pass or graduate (any discipline)
+• Basic math & programming helpful 
+Fees:
+• ₹40,000 – ₹1,50,000 (certification courses)
+• ₹30k–₹70k for mid-tier bootcamps 
+Curriculum / Syllabus (Typical):
+• Python programming basics
+• Statistics & probability
+• Data preprocessing & visualization
+• SQL & databases
+• Machine Learning algorithms
+• Feature engineering & model evaluation
+• Capstone / real-world projects 
+Tools Taught:
+Python, Pandas, NumPy, Scikit-Learn, SQL, Power BI/Tableau, Jupyter Notebooks 
+Projects Included:
+• Real datasets analysis
+• Predictive modelling
+• End-to-end ML projects
+• Dashboards & visualizations 
+Certification Info:
+Certificate on completion (varies by institute – internal or third-party) 
+Placement Support Detail:
+• Resume review
+• Mock interviews
+• Job referral lists
+• Placement guidance (not always guaranteed)
